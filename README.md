@@ -1,7 +1,6 @@
 # Hi, I'm Riya!
 
-Senior Content Writer based in Kolkata, writing technical B2B content
-across Salesforce, Snowflake, Databricks, and AI/ML.
+Technical writer based in Kolkata, documenting Salesforce, Snowflake, Databricks, and AI/ML products.
 
 ## What I do
 - Technical documentation and SOPs
