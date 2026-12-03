@@ -11,8 +11,8 @@ Senior content writer based in Kolkata, writing for B2B technology: Salesforce, 
 
 ## My portfolio
 
-- [Content marketing work](https://github.com/writeringit/technical-writing-portfolio/tree/main/content-marketing)
-- [Technical writing portfolio](https://github.com/writeringit/technical-writing-portfolio)
+- [Content marketing work](https://github.com/writeringit/riya-dutta-portfolio/tree/main/content-marketing)
+- [Full portfolio](https://github.com/writeringit/riya-dutta-portfolio)
 
 ## Connect
 
