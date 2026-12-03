@@ -1,15 +1,19 @@
 # Hi, I'm Riya!
 
-Technical writer based in Kolkata, documenting Salesforce, Snowflake, Databricks, and AI/ML products.
+Senior content writer based in Kolkata, writing for B2B technology: Salesforce, Snowflake, Databricks and AI/ML products.
 
 ## What I do
-- Technical documentation and SOPs
-- Service pages and website content strategy
+
+- Video scripts, press releases, whitepapers and case studies
+- Website, service page and ad page copy
 - SEO and GEO-optimized content
-- White papers, case studies, and technical articles
+- Technical documentation and SOPs
 
 ## My portfolio
-- [My technical writing portfolio](https://github.com/writeringit/silver-giggle)
+
+- [Content marketing work](https://github.com/writeringit/technical-writing-portfolio/tree/main/content-marketing)
+- [Technical writing portfolio](https://github.com/writeringit/technical-writing-portfolio)
 
 ## Connect
+
 [LinkedIn](https://www.linkedin.com/in/riya-dutta-48a38b183/)
